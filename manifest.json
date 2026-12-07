@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Midnight Green",
+  "version": "1.0",
+  "description": "Black theme with vivid green highlighted active tab.",
+  "theme": {
+    "images": {
+      "theme_toolbar": "images/toolbar.png"
+    },
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [10, 10, 10],
+      "toolbar": [0, 0, 0],
+      "tab_text": [255, 255, 255],
+      "tab_background_text": [170, 170, 170],
+      "bookmark_text": [255, 255, 255],
+      "toolbar_button_icon": [255, 255, 255],
+      "omnibox_background": [60, 60, 64],
+      "omnibox_text": [255, 255, 255],
+      "ntp_background": [32, 33, 36],
+      "ntp_text": [255, 255, 255]
+    }
+  }
+}
