@@ -26,8 +26,8 @@ TAB_LINE_START = 22          # Row where the tab line starts
 TAB_LINE_THICKNESS = 3       # 3px like the reference
 
 # Bottom separator line (toolbar to page)
-BOTTOM_LINE_ROW = 58         # Where the bottom line starts
-BOTTOM_LINE_THICKNESS = 1    # 1px like the reference
+BOTTOM_LINE_ROW = 56         # Where the bottom line starts (moved up to accommodate thickness)
+BOTTOM_LINE_THICKNESS = 3    # 3px to match the top line
 # =======================================
 
 WIDTH = 25
